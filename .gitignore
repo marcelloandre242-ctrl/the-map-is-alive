@@ -1,0 +1,26 @@
+# Arquivos de place e builds do Roblox
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# Ferramentas locais
+.claude/
+graphify-out/
+logs/
+Packages/
+DevPackages/
+roblox.toml.local
+
+# Segredos
+.env
+.env.*
+*.key
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
